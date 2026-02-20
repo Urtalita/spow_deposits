@@ -1,0 +1,15 @@
+{
+  "structures": [
+    {
+      "structure": "spow_deposits:deposit",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 1888824323,
+    "spacing": 15,
+    "separation": 6,
+    "spread_type": "linear"
+  }
+}

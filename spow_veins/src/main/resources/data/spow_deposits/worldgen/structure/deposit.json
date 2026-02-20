@@ -1,0 +1,7 @@
+{
+  "type": "spow_deposits:deposit_structure",
+  "biomes": "#minecraft:is_overworld",
+  "step": "underground_ores",
+  "spawn_overrides": {},
+  "terrain_adaptation": "none"
+}

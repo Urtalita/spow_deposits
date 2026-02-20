@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ptp",
+    "igi",
+    "cic"
+  ],
+  "key": {
+    "c": {
+      "item": "minecraft:comparator"
+    },
+    "i": {
+      "item": "minecraft:iron_ingot"
+    },
+    "g": {
+      "item": "minecraft:lime_stained_glass_pane"
+    },
+    "t": {
+      "item": "minecraft:redstone_torch"
+    },
+    "p": {
+      "item": "minecraft:heavy_weighted_pressure_plate"
+    }
+  },
+  "result": {
+    "item": "spow_deposits:locator"
+  }
+}
